@@ -1,10 +1,10 @@
 {
   "version": "2.1.0-hot.16",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.0-hot.16.zip",
-  "sha256": "5471e7b8dabdc338dfa06d639aaabd9480f293e7bba8c359c42554137544dc46",
-  "notes": "v2.1.0-hot.16 (6df504d)：合入 PR #9，新增顶栏「🐛 反馈」脱敏 Bug 自动上报、运行诊断预览与离线补传队列。",
-  "publishedAt": "2026-12-10T06:48:04.819Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.0-hot.16.zip",
+  "sha256": "519df45b6db28788a7b4f68e43df29c4a8c454b6bd79a3941e82a30f1af2c456",
+  "notes": "v2.1.0-hot.16 (24b430a)：合入 PR #9 脱敏 Bug 自动上报、顶栏「🐛 反馈」诊断预览与跨平台指纹归一修复。",
+  "publishedAt": "2026-12-10T07:30:19.396Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "JFNnUZ8zeV+qo4cT6N96mkHQl9oHV0cUYa28XJTs7cmawC4GZKCF1cRb5kfvBlOi8u3kfH3uAssv6kSsCrt0AA=="
+  "signature": "7xb3pA2erqXKobqq0FPYwkIV1LanrtA6/OaxNX8gk7lZYpupfx+l6HEV/6uwX/rpwKZ0sePwq6MZwWA8+Sf6AQ=="
 }

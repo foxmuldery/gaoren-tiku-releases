@@ -1,10 +1,10 @@
 {
-  "version": "2.1.0-hot.15",
+  "version": "2.1.0-hot.16",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.0-hot.15.zip",
-  "sha256": "ebd246b68687143860aade1cf2fb66ee1ab52cecd27becb5c516aa849e41e2a4",
-  "notes": "v2.1.0-hot.15 (58dd679)：同步 Build #19 最新前端（v1.8 备份无痛迁移、模块化重构、人工回退防反跳、上下标与 OMML 化学方程式导出）。",
-  "publishedAt": "2026-12-10T06:35:57.176Z",
+  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.0-hot.16.zip",
+  "sha256": "5471e7b8dabdc338dfa06d639aaabd9480f293e7bba8c359c42554137544dc46",
+  "notes": "v2.1.0-hot.16 (6df504d)：合入 PR #9，新增顶栏「🐛 反馈」脱敏 Bug 自动上报、运行诊断预览与离线补传队列。",
+  "publishedAt": "2026-12-10T06:48:04.819Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "u9FU836f+BXu9OAhft44OnKjJ1lXusAwhR6on1T53AtF4Dw8KRy9iZk14LXy5s1l8M07D1OS/wdJrQtutd/EDQ=="
+  "signature": "JFNnUZ8zeV+qo4cT6N96mkHQl9oHV0cUYa28XJTs7cmawC4GZKCF1cRb5kfvBlOi8u3kfH3uAssv6kSsCrt0AA=="
 }

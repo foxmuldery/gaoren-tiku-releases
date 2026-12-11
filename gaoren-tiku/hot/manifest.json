@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.1",
+  "version": "2.1.1-hot.2",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.1.zip",
-  "sha256": "05f04c92f65e39a245de945a86bd35dd4c2e6c111cf3891912ab4faeb10a3dc6",
-  "notes": "修复备份导入防误去重与 Windows 中文 ZIP GBK 兼容，补全地理/道法动态学科树，并默认开启脱敏异常自动上报（支持 2.1.0/2.1.1 原位生效）。",
-  "publishedAt": "2026-12-11T05:51:07.190Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.2.zip",
+  "sha256": "343e7e173507af86cefa7eeb2aa458e89181b78c0bcc541d5975644940cb9618",
+  "notes": "对齐 v2.1.1 加固版前端（不限时 100 题 + 5 套导出试用提示、联网静默额度同步与最新排版修复）。",
+  "publishedAt": "2026-12-11T08:13:58.429Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "fk3UfjmengzN6D3tDHPV5a7nTLwQ06AsZMqASUOSSh6zpc2LoZ6DOcbWPM9jteO/j9+brEFJ7LoGzy7KfIluDg=="
+  "signature": "wDezTZdRVKe3T4wogoH0Fi1WQygQ1WrsGmQoHJxU4A0YqrQwcp6V6t0jmwGJbkot9xlv263DXLLm/Gi4QNP4DQ=="
 }

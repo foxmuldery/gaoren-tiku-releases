@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.5",
+  "version": "2.1.1-hot.6",
   "sku": "free",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.1-hot.5.zip",
-  "sha256": "16b051757cb962954c5442486e31cff0d6be82092408e61072786178760218cd",
-  "notes": "新增自定义多级目录树（支持增删分支/改名全库联动/调整上级与排序/缩进大纲建树）、题目卡片与精修台可检索下拉打标、批量打标，末级目录按「年份降序 → 录入时间降序」展示",
-  "publishedAt": "2026-12-11T10:01:17.393Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.1-hot.6.zip",
+  "sha256": "951330e6d991e2cd9547296b580c2ef59cf68d5759ec291e880e3806ce6d0622",
+  "notes": "新增第3目录树「二维章节进度矩阵」（表格展示 1-1 纯1节 / 1-2 1~2节综合 / 2-2 纯2节，支持自定义小节增删改名全库联动、精确格与不超纲范围双检索、统一可检索下拉手工打标），并支持章节树/专题树/矩阵表三树切换",
+  "publishedAt": "2026-12-11T10:32:48.798Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "uIKugJskENXLfElKVwq6X5rh3Ylm1eBt5AfglfJQ+FPDImE+RZq/HFtXQThh90MLt+0kKZq51Dk5LOjyIhFVAw=="
+  "signature": "MqHQvfZIhu+A2vTf7N9qYdhTzTjqzzAbEDP87tcvlVzhSqJhtDdyn/fk7Ra5gw03aPQHkiYv5hGslVKehR0JAg=="
 }

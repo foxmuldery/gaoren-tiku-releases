@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.6",
+  "version": "2.1.1-hot.7",
   "sku": "free",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.1-hot.6.zip",
-  "sha256": "951330e6d991e2cd9547296b580c2ef59cf68d5759ec291e880e3806ce6d0622",
-  "notes": "新增第3目录树「二维章节进度矩阵」（表格展示 1-1 纯1节 / 1-2 1~2节综合 / 2-2 纯2节，支持自定义小节增删改名全库联动、精确格与不超纲范围双检索、统一可检索下拉手工打标），并支持章节树/专题树/矩阵表三树切换",
-  "publishedAt": "2026-12-11T10:32:48.798Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.1-hot.7.zip",
+  "sha256": "c949ca3baa65ffcc9d6204ee88dab52b3c04941ef6f3d1d05d08e5b49d0f6f65",
+  "notes": "顶栏新增「📖 帮助」应用内使用说明（内置自定义目录树/二维章节矩阵、录题粘贴与快捷键、组卷备份三页签，支持一键直达管理器）",
+  "publishedAt": "2026-12-11T10:44:43.373Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "MqHQvfZIhu+A2vTf7N9qYdhTzTjqzzAbEDP87tcvlVzhSqJhtDdyn/fk7Ra5gw03aPQHkiYv5hGslVKehR0JAg=="
+  "signature": "niCYyfFAm4YlH/tdfXVb/L0plyiQgElyxk1AzPTib6WTcBHrmbxRnHg/hzMxTLHrH7TnUyTVLkwp/z10Lk1+Dg=="
 }

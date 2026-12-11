@@ -1,10 +1,11 @@
 {
-  "version": "2.1.0-hot.16",
+  "version": "2.1.1-hot.1",
+  "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.0-hot.16.zip",
-  "sha256": "519df45b6db28788a7b4f68e43df29c4a8c454b6bd79a3941e82a30f1af2c456",
-  "notes": "v2.1.0-hot.16 (24b430a)：合入 PR #9 脱敏 Bug 自动上报、顶栏「🐛 反馈」诊断预览与跨平台指纹归一修复。",
-  "publishedAt": "2026-12-10T07:30:19.396Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.1.zip",
+  "sha256": "05f04c92f65e39a245de945a86bd35dd4c2e6c111cf3891912ab4faeb10a3dc6",
+  "notes": "修复备份导入防误去重与 Windows 中文 ZIP GBK 兼容，补全地理/道法动态学科树，并默认开启脱敏异常自动上报（支持 2.1.0/2.1.1 原位生效）。",
+  "publishedAt": "2026-12-11T05:51:07.190Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "7xb3pA2erqXKobqq0FPYwkIV1LanrtA6/OaxNX8gk7lZYpupfx+l6HEV/6uwX/rpwKZ0sePwq6MZwWA8+Sf6AQ=="
+  "signature": "fk3UfjmengzN6D3tDHPV5a7nTLwQ06AsZMqASUOSSh6zpc2LoZ6DOcbWPM9jteO/j9+brEFJ7LoGzy7KfIluDg=="
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.3",
+  "version": "2.1.1-hot.4",
   "sku": "free",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.1-hot.3.zip",
-  "sha256": "6fd5f54878bacf63d9017510324551f8aba1f46a0b152daef3065ec2ccbd1703",
-  "notes": "修复 Word/WPS 剪贴板粘贴表格被打散、下划线填空线丢失、同行双填空线误吞正文与化学实验题学科识别问题（重启即生效）",
-  "publishedAt": "2026-12-11T08:23:43.889Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.1-hot.4.zip",
+  "sha256": "24f10d6a0174bd63272d3722a530ae1c82af52b3d51e4d9e1e74265cef200a51",
+  "notes": "修复网页表格线/下边框填空与 Word 下划线命令粘贴及导入丢失横线和断行问题，精简在线更新弹窗文案",
+  "publishedAt": "2026-12-11T09:13:37.379Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "60y7vvQh66SRK04Pbyt4xYO0JfsFjZqOvM+lMkWMToOZ+r2ZuoaZW6Po2/7kLS5a4gOuJX2Fnr4usFxkrBOiBQ=="
+  "signature": "aXoxx8IMFC8+FToQpfd9ytV0GG6CHQRp7YMstqLYu8kRLaPBCgrlJpjas8IMAkQTzZ/DHkKFCkRrW2cGGKQ8Ag=="
 }

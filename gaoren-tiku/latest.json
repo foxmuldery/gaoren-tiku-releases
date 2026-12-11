@@ -1,13 +1,13 @@
 {
   "version": "2.1.1",
   "sku": "commercial",
-  "notes": "高人题库 v2.1.1 正式版在线更新（内置纯 ONNX 离线公式引擎、非 C 盘迁移与 5 快照保护、16:9 讲义 PPTX、框选抠图精修与五档新定价）。",
-  "pub_date": "2026-12-11T05:16:35.438Z",
+  "notes": "高人题库 v2.1.1 完整加固版（Build #45：内置纯 ONNX 离线 OCR + 5 重注册表防重装 + 策略 A 联网同步 + 4 层反破解加固）",
+  "pub_date": "2026-12-11T07:31:58Z",
   "platforms": {
     "windows-x86_64": {
       "version": "2.1.1",
       "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.1/GaorenTiku_2.1.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUpnT05Vcy95VFJaUVNjTXpXRmRmL0JXcnRZWmZsZ2NHTnlmcHEzT0tSK1F0R2d6N2dDUjFBK1g1clpUanpGRVFYSm9mZ3Zod09sRHd5aWxobDB5V1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY0MzE5CWZpbGU6R2FvcmVuVGlrdV8yLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjEKOSsvaGF6VHk1UmpiZWtUa2hwbm4wL3VqK294b0pyNDNTSjJCb3ZJcmd5ZmRJQjlFSW5CL2piMWk3T2xnTVZadjRPQjFZVHllaUhxc2hLdEZiMkxiRGc9PQo=",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbU55WWNGSWRQMmlSRnpVa09RTERBbEZuZHVCUndkTVdRdUdnSlc2UXo5dGFYbitsdU1lTUpKWVREc0ZYQjFZaGtqZXdMUTFZRUdaakpVWFZVUDJFdGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTczNTY0CWZpbGU6R2FvcmVuVGlrdV8yLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjEKSW42YVdwN2hJTHVvV1hJMVV4cXQwc29UU3hQeTdGSVNwWnFoNHJPTFJlbVNGZFI2RFFoMlFXak9zY2NqM01VMWk3MmxZS3JSQ25sYmxDdVJkWEFoQVE9PQo=",
       "sha256": "a12f69758afa9804b14d81ff583ec4caa67ea3d38ba8e3d41cd16c2265a93a74",
       "size": 692873839
     }

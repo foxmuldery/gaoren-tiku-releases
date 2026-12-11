@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.4",
+  "version": "2.1.1-hot.5",
   "sku": "free",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.1-hot.4.zip",
-  "sha256": "24f10d6a0174bd63272d3722a530ae1c82af52b3d51e4d9e1e74265cef200a51",
-  "notes": "修复网页表格线/下边框填空与 Word 下划线命令粘贴及导入丢失横线和断行问题，精简在线更新弹窗文案",
-  "publishedAt": "2026-12-11T09:13:37.379Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.1-hot.5.zip",
+  "sha256": "16b051757cb962954c5442486e31cff0d6be82092408e61072786178760218cd",
+  "notes": "新增自定义多级目录树（支持增删分支/改名全库联动/调整上级与排序/缩进大纲建树）、题目卡片与精修台可检索下拉打标、批量打标，末级目录按「年份降序 → 录入时间降序」展示",
+  "publishedAt": "2026-12-11T10:01:17.393Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "aXoxx8IMFC8+FToQpfd9ytV0GG6CHQRp7YMstqLYu8kRLaPBCgrlJpjas8IMAkQTzZ/DHkKFCkRrW2cGGKQ8Ag=="
+  "signature": "uIKugJskENXLfElKVwq6X5rh3Ylm1eBt5AfglfJQ+FPDImE+RZq/HFtXQThh90MLt+0kKZq51Dk5LOjyIhFVAw=="
 }

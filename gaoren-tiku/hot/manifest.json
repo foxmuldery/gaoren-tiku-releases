@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.7",
+  "version": "2.1.1-hot.8",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.7.zip",
-  "sha256": "c949ca3baa65ffcc9d6204ee88dab52b3c04941ef6f3d1d05d08e5b49d0f6f65",
-  "notes": "顶栏新增「📖 帮助」应用内使用说明（内置自定义目录树/二维章节矩阵、录题粘贴与快捷键、组卷备份三页签，支持一键直达管理器）",
-  "publishedAt": "2026-12-11T10:45:45.963Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.8.zip",
+  "sha256": "b3283d809e06ef507dc1376cc428c1e8149d78a574d772c8034f86c93789bd0a",
+  "notes": "新增「📷 扫描/截图识图建树」：支持 Ctrl+V 贴目录截图、多张目录照片、PDF 目录页离线 OCR 识别，自动去页码并分级，左编辑右实时预览微调后一键导入章节树/专题树/二维矩阵",
+  "publishedAt": "2026-12-11T11:20:47.132Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "GlyQqIe3fTcGERTDhGoeZxfmZx/8u11/rn5Pb0pOlTwwbPzChz05l2UmQyaMlIPq5H7zgO0OQyiOO4FHSsTwDw=="
+  "signature": "JekRsHh4/LtQDW+8lYkhM7YOpBy3JHLIdDD5PzocZ6tit/7tANdC1ORid5y60M/TKHsp52PYWccjK3HlHZXAAg=="
 }

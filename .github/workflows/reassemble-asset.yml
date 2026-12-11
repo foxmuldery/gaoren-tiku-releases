@@ -1,0 +1,51 @@
+name: Reassemble Chunked Release Asset
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v2.1.1)"
+        required: true
+      prefix:
+        description: "Chunk filename prefix (e.g. win211.part)"
+        required: true
+      output_name:
+        description: "Final asset filename (e.g. GaorenTiku_2.1.1_x64-setup.exe)"
+        required: true
+      expected_sha256:
+        description: "Expected SHA-256 hex of reassembled file"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  reassemble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download chunks, reassemble, verify SHA-256, upload final asset & clean up chunks
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          PREFIX: ${{ inputs.prefix }}
+          OUTPUT_NAME: ${{ inputs.output_name }}
+          EXPECTED_SHA256: ${{ inputs.expected_sha256 }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/reassemble
+          cd /tmp/reassemble
+          gh release download "$TAG" --pattern "${PREFIX}*" -R "${{ github.repository }}"
+          ls -lh ${PREFIX}*
+          cat ${PREFIX}* > "$OUTPUT_NAME"
+          ACTUAL_SHA=$(sha256sum "$OUTPUT_NAME" | awk '{print $1}')
+          echo "Actual SHA-256:   $ACTUAL_SHA"
+          echo "Expected SHA-256: $EXPECTED_SHA256"
+          if [ "$ACTUAL_SHA" != "$EXPECTED_SHA256" ]; then
+            echo "ERROR: SHA-256 mismatch!" >&2
+            exit 1
+          fi
+          gh release upload "$TAG" "$OUTPUT_NAME" -R "${{ github.repository }}" --clobber
+          for f in ${PREFIX}*; do
+            gh release delete-asset "$TAG" "$f" -R "${{ github.repository }}" -y
+          done
+          echo "REASSEMBLE_AND_CLEANUP_OK"

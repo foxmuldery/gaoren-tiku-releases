@@ -1,19 +1,15 @@
 {
-  "version": "2.1.0",
-  "notes": "高人题库 v2.1.0 双端版（Windows Build #19 + macOS ARM64 Build #22）：纯 ONNX 离线理科公式识别（PP-DocLayoutV3 + PP-FormulaNet_plus-M + PP-OCRv5 Server）、v1.8 同步包无痛迁移、脱敏 Bug 自动上报与双轨在线静默更新。",
-  "pub_date": "2026-12-10T07:30:19.311Z",
+  "version": "2.1.1",
+  "sku": "commercial",
+  "notes": "高人题库 v2.1.1 正式版在线更新（内置纯 ONNX 离线公式引擎、非 C 盘迁移与 5 快照保护、16:9 讲义 PPTX、框选抠图精修与五档新定价）。",
+  "pub_date": "2026-12-11T05:16:35.438Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.0/GaorenTiku_2.1.0_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUZ6cnRLRHZaNmJ4MDBqRjZwdjhpQytNOEtoc0tCSU8rTGJKUkcwbk0xQmFXMWpnTFFRTHQzYzdJT25valJyYWV5bEV2VnlZSmIzNlU0UFdPcFJPTEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg0MjU5CWZpbGU6R2FvcmVuVGlrdV8yLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjAKS3pkRWtBWVVSSUV5S2owbXFqbVBLTTBjNWxSbXAyL1lvSVZjRXFuMk92TlZnUXd3b2k4WTVCYlRBVmlHNTBaY2o0akw0TXhGRzljQ1NhNlFyamwwQlE9PQo=",
-      "sha256": "d5c226ca1ce5a46e35f9a9172442ef293244d15a7cde4099a11744fbc9d62f35",
-      "size": 709550530
-    },
-    "darwin-aarch64": {
-      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.0/GaorenTiku_2.1.0_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbU9DV21LVWZPZnNRYkpTN3F6UWpQVUhlRkdJTmpYUk42WkhjTUQzUTZGaHdDYmNrVkdUNWJocmxBSmwyYmg5T2dxV05WTFJyZHFLM2dIbG5zeC9qOUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODg3NzcyCWZpbGU6R2FvcmVuVGlrdV8yLjEuMF9hYXJjaDY0LmFwcC50YXIuZ3oKOXl3cDFGdXpiNU9VVU1KQmxDOVJGV2c0bEk1dWdQcUo2cUJsTlFsQnlVRnl5VWxhU24zNmk5SWpLM3dGRGViNVlpTGoyZWJxL0hRbHBMUjFhNzNGQ2c9PQo=",
-      "sha256": "2ab4391d385beab9eb6e639194e15bc81a2ee2a627fceccc207e55f335a01d32",
-      "size": 692842434
+      "version": "2.1.1",
+      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.1/GaorenTiku_2.1.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUpnT05Vcy95VFJaUVNjTXpXRmRmL0JXcnRZWmZsZ2NHTnlmcHEzT0tSK1F0R2d6N2dDUjFBK1g1clpUanpGRVFYSm9mZ3Zod09sRHd5aWxobDB5V1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY0MzE5CWZpbGU6R2FvcmVuVGlrdV8yLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjEKOSsvaGF6VHk1UmpiZWtUa2hwbm4wL3VqK294b0pyNDNTSjJCb3ZJcmd5ZmRJQjlFSW5CL2piMWk3T2xnTVZadjRPQjFZVHllaUhxc2hLdEZiMkxiRGc9PQo=",
+      "sha256": "a12f69758afa9804b14d81ff583ec4caa67ea3d38ba8e3d41cd16c2265a93a74",
+      "size": 692873839
     }
   }
 }

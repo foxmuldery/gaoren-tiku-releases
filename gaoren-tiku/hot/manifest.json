@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.8",
+  "version": "2.1.1-hot.9",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.8.zip",
-  "sha256": "b3283d809e06ef507dc1376cc428c1e8149d78a574d772c8034f86c93789bd0a",
-  "notes": "新增「📷 扫描/截图识图建树」：支持 Ctrl+V 贴目录截图、多张目录照片、PDF 目录页离线 OCR 识别，自动去页码并分级，左编辑右实时预览微调后一键导入章节树/专题树/二维矩阵",
-  "publishedAt": "2026-12-11T11:20:47.132Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.9.zip",
+  "sha256": "e666f8e164ef90f5a7aaa0187e09624d74fed02ab8389f27cb9ab7f9b530c0ea",
+  "notes": "新增「✍️ 手动录入 / 粘贴文本建树」：左侧栏一键「✍️ 录目录」，支持直接粘贴 Word/网页纯文本、Excel 多列（含合并单元格）、斜杠/箭头路径、Markdown 标题或单行写法，粘贴瞬间自动转成多级目录树并实时预览微调",
+  "publishedAt": "2026-12-11T13:26:53.632Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "JekRsHh4/LtQDW+8lYkhM7YOpBy3JHLIdDD5PzocZ6tit/7tANdC1ORid5y60M/TKHsp52PYWccjK3HlHZXAAg=="
+  "signature": "mbE7mEHnJivrk2gs60EFW4Po1UGC1iVlc0yOeY7eJFLQcqtE6j+n3VVv7L4esrZyTH2XjQLhSAgijxk0tXi/AQ=="
 }

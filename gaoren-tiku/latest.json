@@ -1,15 +1,15 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "sku": "commercial",
-  "notes": "高人题库 v2.1.1 完整加固版（Build #45：内置纯 ONNX 离线 OCR + 5 重注册表防重装 + 策略 A 联网同步 + 4 层反破解加固）",
-  "pub_date": "2026-12-11T07:31:58Z",
+  "notes": "修复跨库写入、备份恢复不完整及导出漏图，支持精修文字暂存和师生双卷保存。升级后不再加载早于内置版本的热更新。",
+  "pub_date": "2026-12-12T09:15:39.751Z",
   "platforms": {
     "windows-x86_64": {
-      "version": "2.1.1",
-      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.1/GaorenTiku_2.1.1_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbU55WWNGSWRQMmlSRnpVa09RTERBbEZuZHVCUndkTVdRdUdnSlc2UXo5dGFYbitsdU1lTUpKWVREc0ZYQjFZaGtqZXdMUTFZRUdaakpVWFZVUDJFdGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTczNTY0CWZpbGU6R2FvcmVuVGlrdV8yLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjEKSW42YVdwN2hJTHVvV1hJMVV4cXQwc29UU3hQeTdGSVNwWnFoNHJPTFJlbVNGZFI2RFFoMlFXak9zY2NqM01VMWk3MmxZS3JSQ25sYmxDdVJkWEFoQVE9PQo=",
-      "sha256": "365365a58673046abf72bc24a8b011a0a116e9fbd723258e328c59b7354810ee",
-      "size": 692573668
+      "version": "2.1.2",
+      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.2/GaorenTiku_2.1.2_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUVLa3RSWlhpNTFRRGRqWXlTZ0RuVklGSGtVa3JyZHlmVjZkSlBJUGtEWnBIZVQzY05kY0hyUDFDenJ3QzFpeHhFbzdVM3IyY1NwSnRqTFdMOXV0RWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY1OTYxCWZpbGU6R2FvcmVuVGlrdV8yLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjIKVXpIeWNPdzVUSUVrTE1rRncyOTZJaEJFWlUrckhiRkltQWJ1YmVoc0ZML25pYnllcXUzUzNNZUJlbHUwVlhEN2NTMS9CL3VpNEJFL0lmaVB5OTFKRFE9PQo=",
+      "sha256": "78199565cd8b3a0d7a4f26478277182b4a85173beafab8e7464170ace8f61aaf",
+      "size": 692366086
     }
   }
 }

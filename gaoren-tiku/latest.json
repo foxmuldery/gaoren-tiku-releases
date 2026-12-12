@@ -1,8 +1,8 @@
 {
   "version": "2.1.2",
   "sku": "commercial",
-  "notes": "修复跨库写入、备份恢复不完整及导出漏图，支持精修文字暂存和师生双卷保存。升级后不再加载早于内置版本的热更新。",
-  "pub_date": "2026-12-12T09:15:39.751Z",
+  "notes": "修复跨库写入、备份恢复不完整及导出漏图，支持精修文字暂存和师生双卷保存。升级后不再加载早于内置版本的热更新。升级前建议先备份题库。Mac 仅支持 Apple 芯片，主程序要求 macOS 12 或更高版本，完整离线 OCR 要求 macOS 15 或更高版本。",
+  "pub_date": "2026-12-12T09:55:01.510Z",
   "platforms": {
     "windows-x86_64": {
       "version": "2.1.2",
@@ -10,6 +10,13 @@
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUVLa3RSWlhpNTFRRGRqWXlTZ0RuVklGSGtVa3JyZHlmVjZkSlBJUGtEWnBIZVQzY05kY0hyUDFDenJ3QzFpeHhFbzdVM3IyY1NwSnRqTFdMOXV0RWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY1OTYxCWZpbGU6R2FvcmVuVGlrdV8yLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjIKVXpIeWNPdzVUSUVrTE1rRncyOTZJaEJFWlUrckhiRkltQWJ1YmVoc0ZML25pYnllcXUzUzNNZUJlbHUwVlhEN2NTMS9CL3VpNEJFL0lmaVB5OTFKRFE9PQo=",
       "sha256": "78199565cd8b3a0d7a4f26478277182b4a85173beafab8e7464170ace8f61aaf",
       "size": 692366086
+    },
+    "darwin-aarch64": {
+      "version": "2.1.2",
+      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.2/GaorenTiku_2.1.2_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUF5YnllVHQ1TFlTYUF2UHpYQ3NiUVBKL0dEV2pBQ3JyQ1BvZEF2YU5hNjJzTnhQS1ZYNnVDYktvem1PRXhZWG5vUUJxaGpicFlCazI2SEgvaVBDRFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY5MjgwCWZpbGU6R2FvcmVuVGlrdV8yLjEuMl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjEuMgo2M0JHRFBWb1M3TlpQVzErZ3c3QlF1YVh0amlBc2kxbnNjY1lwWnRFVTlIcXl3cjMxa0gxOERldzBIZzVHbUdIZFArRFNUSWZEYTkzM2kwVlA4eFBEdz09Cg==",
+      "sha256": "8606813ad5cd42ecb2effe1bedbf0def864caadd81b3377a0f8adb6633adb04f",
+      "size": 848163678
     }
   }
 }

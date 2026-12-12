@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.9",
+  "version": "2.1.1-hot.10",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.9.zip",
-  "sha256": "e666f8e164ef90f5a7aaa0187e09624d74fed02ab8389f27cb9ab7f9b530c0ea",
-  "notes": "新增「✍️ 手动录入 / 粘贴文本建树」：左侧栏一键「✍️ 录目录」，支持直接粘贴 Word/网页纯文本、Excel 多列（含合并单元格）、斜杠/箭头路径、Markdown 标题或单行写法，粘贴瞬间自动转成多级目录树并实时预览微调",
-  "publishedAt": "2026-12-11T13:26:53.632Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.10.zip",
+  "sha256": "f1bb9fa900ae6e792e361ba4a5e3992d3688eb7b7c1056003850d88bc5df9899",
+  "notes": "新增「📄 导出目录」一键导出：支持将章节树、专题树与二维章节矩阵导出为 Markdown（.md）或纯文本（.txt），提供实时预览、一键复制与下载文件，纯文本可原样粘回「✍️ 录目录」重建，且仅含目录结构不含题干图片。",
+  "publishedAt": "2026-12-12T02:09:37.212Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "mbE7mEHnJivrk2gs60EFW4Po1UGC1iVlc0yOeY7eJFLQcqtE6j+n3VVv7L4esrZyTH2XjQLhSAgijxk0tXi/AQ=="
+  "signature": "1V2NitDfjCp8SGO1s/O8Cldjvqot7ivgDlAjmuFSL7xB67ltnaUikBO+sAnZ+31i1omAQHNdlIZCYCMBZQkcDA=="
 }

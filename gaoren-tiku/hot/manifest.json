@@ -1,11 +1,11 @@
 {
-  "version": "2.1.2-hot.1",
+  "version": "2.1.2-hot.2",
   "sku": "commercial",
   "minNativeVersion": "2.1.2",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.2-hot.1.zip",
-  "sha256": "e57e3872acf1d772588fc88c8b3a64318c6c170450a4d082b695efc1eed04305",
-  "notes": "新增大批量 PDF 扫描每 5 页自动落盘与断点续跑、原题出处溯源与一键派生变式题双向关联、OS/WPS 版本脱敏日志与匿名转化漏斗；修复目录导出带题数粘回重建问题。",
-  "publishedAt": "2026-12-13T02:02:05.618Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.2-hot.2.zip",
+  "sha256": "7788f12452d627f8eb8c362d37e1c53a5869aca05ada5ffa1721f23a22675686",
+  "notes": "修复题库配图与列表交互，完善精修队列、试卷题型分节和官网授权入口。",
+  "publishedAt": "2026-12-13T09:39:59.043Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "c5RizYUnMD1PsckadR3g162dAqIm5s6i8oYmv+rwgTuFq2114WF0pPQ9jBGjXm/vIhlTwCm6yT4zzGbaCLN7BA=="
+  "signature": "1ohJUOvIr9lkURxww5zKdy0wqxLADjM5utvhZAH5f4BzAcRnaoK7irnJnzMDImvRtlMkUvZcROPYgBwc8S3MCA=="
 }

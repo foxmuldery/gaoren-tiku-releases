@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1-hot.10",
+  "version": "2.1.2-hot.1",
   "sku": "commercial",
-  "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.1-hot.10.zip",
-  "sha256": "f1bb9fa900ae6e792e361ba4a5e3992d3688eb7b7c1056003850d88bc5df9899",
-  "notes": "新增「📄 导出目录」一键导出：支持将章节树、专题树与二维章节矩阵导出为 Markdown（.md）或纯文本（.txt），提供实时预览、一键复制与下载文件，纯文本可原样粘回「✍️ 录目录」重建，且仅含目录结构不含题干图片。",
-  "publishedAt": "2026-12-12T02:09:37.212Z",
+  "minNativeVersion": "2.1.2",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.2-hot.1.zip",
+  "sha256": "e57e3872acf1d772588fc88c8b3a64318c6c170450a4d082b695efc1eed04305",
+  "notes": "新增大批量 PDF 扫描每 5 页自动落盘与断点续跑、原题出处溯源与一键派生变式题双向关联、OS/WPS 版本脱敏日志与匿名转化漏斗；修复目录导出带题数粘回重建问题。",
+  "publishedAt": "2026-12-13T02:02:05.618Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "1V2NitDfjCp8SGO1s/O8Cldjvqot7ivgDlAjmuFSL7xB67ltnaUikBO+sAnZ+31i1omAQHNdlIZCYCMBZQkcDA=="
+  "signature": "c5RizYUnMD1PsckadR3g162dAqIm5s6i8oYmv+rwgTuFq2114WF0pPQ9jBGjXm/vIhlTwCm6yT4zzGbaCLN7BA=="
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2.1.2-hot.2",
+  "version": "2.1.2-hot.3",
   "sku": "commercial",
   "minNativeVersion": "2.1.2",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.2-hot.2.zip",
-  "sha256": "7788f12452d627f8eb8c362d37e1c53a5869aca05ada5ffa1721f23a22675686",
-  "notes": "修复题库配图与列表交互，完善精修队列、试卷题型分节和官网授权入口。",
-  "publishedAt": "2026-12-13T09:39:59.043Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.2-hot.3.zip",
+  "sha256": "6923234515358612ccfda23aedaea49a8186d3d851753dab5e0bcb0549fed102",
+  "notes": "批量回填升级：支持 A–H 区间与不可变变更计划、整批越界/冲突校验、弹窗四分区预览表与单次原子提交防重。",
+  "publishedAt": "2026-12-14T06:26:02.492Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "1ohJUOvIr9lkURxww5zKdy0wqxLADjM5utvhZAH5f4BzAcRnaoK7irnJnzMDImvRtlMkUvZcROPYgBwc8S3MCA=="
+  "signature": "GC4hgIZ4OkQcQBIpLe/7USdq01p+h4Ll55igkNebv9KqemqTxLGHmzjQ48JmRvVgATt7BVRk6ZuGXwIZrT9QCA=="
 }

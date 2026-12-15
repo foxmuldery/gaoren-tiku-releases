@@ -1,22 +1,15 @@
 {
-  "version": "2.1.2",
+  "version": "2.1.3",
   "sku": "commercial",
-  "notes": "修复跨库写入、备份恢复不完整及导出漏图，支持精修文字暂存和师生双卷保存。升级后不再加载早于内置版本的热更新。升级前建议先备份题库。Mac 仅支持 Apple 芯片，主程序要求 macOS 12 或更高版本，完整离线 OCR 要求 macOS 15 或更高版本。",
-  "pub_date": "2026-12-12T09:55:01.510Z",
+  "notes": "高人题库 v2.1.3 原生在线更新（支持非 C 盘迁移、16:9 讲义 PPTX、框选抠图精修与最新离线公式引擎；由 v2.1.3-build.48 自动镜像）。",
+  "pub_date": "2026-12-15T22:51:40.342Z",
   "platforms": {
     "windows-x86_64": {
-      "version": "2.1.2",
-      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.2/GaorenTiku_2.1.2_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUVLa3RSWlhpNTFRRGRqWXlTZ0RuVklGSGtVa3JyZHlmVjZkSlBJUGtEWnBIZVQzY05kY0hyUDFDenJ3QzFpeHhFbzdVM3IyY1NwSnRqTFdMOXV0RWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY1OTYxCWZpbGU6R2FvcmVuVGlrdV8yLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjIKVXpIeWNPdzVUSUVrTE1rRncyOTZJaEJFWlUrckhiRkltQWJ1YmVoc0ZML25pYnllcXUzUzNNZUJlbHUwVlhEN2NTMS9CL3VpNEJFL0lmaVB5OTFKRFE9PQo=",
-      "sha256": "78199565cd8b3a0d7a4f26478277182b4a85173beafab8e7464170ace8f61aaf",
-      "size": 692366086
-    },
-    "darwin-aarch64": {
-      "version": "2.1.2",
-      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.2/GaorenTiku_2.1.2_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUF5YnllVHQ1TFlTYUF2UHpYQ3NiUVBKL0dEV2pBQ3JyQ1BvZEF2YU5hNjJzTnhQS1ZYNnVDYktvem1PRXhZWG5vUUJxaGpicFlCazI2SEgvaVBDRFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY5MjgwCWZpbGU6R2FvcmVuVGlrdV8yLjEuMl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjEuMgo2M0JHRFBWb1M3TlpQVzErZ3c3QlF1YVh0amlBc2kxbnNjY1lwWnRFVTlIcXl3cjMxa0gxOERldzBIZzVHbUdIZFArRFNUSWZEYTkzM2kwVlA4eFBEdz09Cg==",
-      "sha256": "8606813ad5cd42ecb2effe1bedbf0def864caadd81b3377a0f8adb6633adb04f",
-      "size": 848163678
+      "version": "2.1.3",
+      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.3/GaorenTiku_2.1.3_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUQyandxMVZNVFRmZUJvanQrSS9zMktQckhEQXEvRVhrUE5LaFAxUURHQnBKTGFjTkhyb0RzOGx0S21mamFjcm9uWlhId3JaQjhoR2k3bURqZWdmSFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc0ODcwCWZpbGU6R2FvcmVuVGlrdV8yLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjMKekZ4V1F5QUZtbFdHTHprMGNwNDkxRyt6TTZnZXFMRFVDM3J1TnJHSEVZajFPRE9FYVMzdVYvRytoVUFFcTNuNjAyQTV4c3JtSlZ0d05KamlBMHJnQWc9PQo=",
+      "sha256": "b29f1263f2215085f1f3b23660a98c8c2eeca6c8eed7b2f5160ff887d3ac1646",
+      "size": 692279291
     }
   }
 }

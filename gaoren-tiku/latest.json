@@ -1,7 +1,7 @@
 {
   "version": "2.1.3",
   "sku": "commercial",
-  "notes": "高人题库 v2.1.3 原生在线更新（支持非 C 盘迁移、16:9 讲义 PPTX、框选抠图精修与最新离线公式引擎；由 v2.1.3-build.48 自动镜像）。",
+  "notes": "Windows v2.1.3 加快大题库打开、搜索、章节筛选、批量整理和师生双卷 Word 导出。修复重复导入同一份 Word 时默认难度不同导致的重复入库，以及部分选项图保存后在题干重复显示的问题。已有重复题不会自动删除，升级前建议先备份题库。 Mac 继续提供已公证的 v2.1.2。",
   "pub_date": "2026-12-15T22:51:40.342Z",
   "platforms": {
     "windows-x86_64": {
@@ -10,6 +10,13 @@
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUQyandxMVZNVFRmZUJvanQrSS9zMktQckhEQXEvRVhrUE5LaFAxUURHQnBKTGFjTkhyb0RzOGx0S21mamFjcm9uWlhId3JaQjhoR2k3bURqZWdmSFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc0ODcwCWZpbGU6R2FvcmVuVGlrdV8yLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246Mi4xLjMKekZ4V1F5QUZtbFdHTHprMGNwNDkxRyt6TTZnZXFMRFVDM3J1TnJHSEVZajFPRE9FYVMzdVYvRytoVUFFcTNuNjAyQTV4c3JtSlZ0d05KamlBMHJnQWc9PQo=",
       "sha256": "b29f1263f2215085f1f3b23660a98c8c2eeca6c8eed7b2f5160ff887d3ac1646",
       "size": 692279291
+    },
+    "darwin-aarch64": {
+      "version": "2.1.2",
+      "url": "https://github.com/foxmuldery/gaoren-tiku-releases/releases/download/v2.1.2/GaorenTiku_2.1.2_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkE5SnRWcnFkbUF5YnllVHQ1TFlTYUF2UHpYQ3NiUVBKL0dEV2pBQ3JyQ1BvZEF2YU5hNjJzTnhQS1ZYNnVDYktvem1PRXhZWG5vUUJxaGpicFlCazI2SEgvaVBDRFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY5MjgwCWZpbGU6R2FvcmVuVGlrdV8yLjEuMl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjEuMgo2M0JHRFBWb1M3TlpQVzErZ3c3QlF1YVh0amlBc2kxbnNjY1lwWnRFVTlIcXl3cjMxa0gxOERldzBIZzVHbUdIZFArRFNUSWZEYTkzM2kwVlA4eFBEdz09Cg==",
+      "sha256": "8606813ad5cd42ecb2effe1bedbf0def864caadd81b3377a0f8adb6633adb04f",
+      "size": 848163678
     }
   }
 }

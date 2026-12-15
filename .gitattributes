@@ -1,0 +1,3 @@
+# The detached Ed25519 signature covers the exact bytes served by GitHub.
+/gaoren-tiku/latest.json text eol=lf
+/gaoren-tiku/latest.json.sig text eol=lf

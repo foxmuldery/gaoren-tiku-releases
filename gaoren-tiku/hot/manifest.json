@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.2",
+  "version": "2.1.3-hot.3",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.2.zip",
-  "sha256": "90e2c557de1ce1c4987cefa32ebd03dc5c037dd782f59a86989ddb70e64e24c6",
-  "notes": "1. 16:9 讲评 PPTX 升级：单题最多支持 4 张配图按 1×2 / 2×2 自适应网格排布不丢图，括号计数展开嵌套分式/根号并补全 ∵/∴/≌ 等初高中几何符号，默认开启「课堂单击显现答案解析」防剧透动画；2. 机读答题卡升级：填空横线按 A4/A3/B4/8K/三栏物理栏宽动态适配防折行，超长多小问解答题拆分为独立子行消除页底留白；3. 包含 v2.1.3-hot.1 全部精修台贴图、多图按行定位与固定操作栏更新。",
-  "publishedAt": "2026-12-16T03:40:00.431Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.3.zip",
+  "sha256": "bc8da3c2dc02bf1636fa82cf3b52d743c0c9228aa43b2ddee45d74833315e0e3",
+  "notes": "1. 修复题库 0 题时仍误显「当前为 3 道样题，已预选入卷」矛盾提示；2. 本机题库读取异常时在主工作区持久展示具体错误原因与「重新载入题库 / 检查题库目录设置」一键恢复按钮；3. Word导入、粘贴/截图与扫描识题入库后自动清空旧筛选条件确保刚入库题目立即可见，筛选为空时提供一键清空筛选按钮；4. 包含 v2.1.3-hot.2 全部讲评 PPTX 与机读答题卡升级。",
+  "publishedAt": "2026-12-16T04:10:44.075Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "/I2uw/VSoqVlL+kUcPS8E2USXIYCdgpRjo3dOCJZ66/CMQcLr28k/xE6KiEdWneY1mzI8FXLpozfczlfjr+AAw=="
+  "signature": "gLzl0oFPCo+FbJ3ImfqD/HxHcVMwctCAvOHKFaF1XXvh7ABJwDX+2yWTfP4CRh/dSlcTyk82lXcOcVyiL5rBCw=="
 }

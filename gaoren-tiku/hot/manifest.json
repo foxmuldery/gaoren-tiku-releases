@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.4",
+  "version": "2.1.3-hot.5",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.4.zip",
-  "sha256": "0e169a43d3d986b5f6d7476e80dc70e18bf7da641ce0a136fe2ccc7388012152",
-  "notes": "1. 紧急修复 v2.1.0 原生安装包热更新后报“无法确认本机题库位置”导致题库不展示与自动回退的问题；2. 补齐 v2.1.0 旧底座在 Word 导出、离线扫描与批量去重时的平滑兼容降级；3. 顶栏版本徽章提前准确展示当前热更版本。",
-  "publishedAt": "2026-12-16T06:59:54.003Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.5.zip",
+  "sha256": "a77ced209bc946abfc12ec5e72654e5992948bb70555e20c6dd446d6c7294ded",
+  "notes": "1. 单 C 盘电脑（无 D/E 盘）及旧版底座取消底栏红底“C盘”告警与首次迁盘弹窗，改为温和备份提示；2. 「原图核对」新增配图 V3 无损精修（✨ 去毛刺匀线：拓扑护盾保留灰原子球与火焰/木块原色、去除文字红青彩边；🔤 宋体标化学式；⬇️ 导出 WPS ≤6cm 高清 PNG）；3. Word/WPS .docx 导出配图物理高度严格封顶 ≤ 6.0 cm。",
+  "publishedAt": "2026-12-16T07:36:25.421Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "5joX1SZcn7YETHS9QiwNNs7IjS9nhHJhSR/FgJygJzeGhdYtWQDpbDxQva+Jk5ZQX1eAnhcv8xZ/G7seCSw/Cw=="
+  "signature": "XFVJ9jL2yaSMf1VAksCzeDm0Cu+Y1AvzfyA9rJfhbMw00kT/s9SqHsmKWeEv7WMGagPjAqO1LP9R7Y2QT6fFDw=="
 }

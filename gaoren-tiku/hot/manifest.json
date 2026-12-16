@@ -1,11 +1,11 @@
 {
-  "version": "2.1.2-hot.3",
+  "version": "2.1.2-hot.5",
   "sku": "commercial",
   "minNativeVersion": "2.1.2",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.2-hot.3.zip",
-  "sha256": "6923234515358612ccfda23aedaea49a8186d3d851753dab5e0bcb0549fed102",
-  "notes": "批量回填升级：支持 A–H 区间与不可变变更计划、整批越界/冲突校验、弹窗四分区预览表与单次原子提交防重。",
-  "publishedAt": "2026-12-14T06:26:02.492Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.2-hot.5.zip",
+  "sha256": "fd72b619455c70203bd998d073fb8a44f56956b6c341d81600e8a427a99610f4",
+  "notes": "加快大题库排序、搜索、章节筛选和组卷预览。修复重复导入同一份 Word 时可能重复入库，以及图片选项保存后又出现在题干的问题。已有重复题和配图保持原样。数据库、OCR 和 Word 导出底层提速需升级桌面版。",
+  "publishedAt": "2026-12-16T00:24:49.405Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "GC4hgIZ4OkQcQBIpLe/7USdq01p+h4Ll55igkNebv9KqemqTxLGHmzjQ48JmRvVgATt7BVRk6ZuGXwIZrT9QCA=="
+  "signature": "hXMlQlRhw9tM/QtGwWN70GE4af3ti2VN1ZpOa2b+p/L592G4rY69W2SLKwbj24PUEpx5ONCRUueJGvt0DvG+CQ=="
 }

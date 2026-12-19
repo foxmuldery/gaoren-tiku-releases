@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.5",
+  "version": "2.1.3-hot.6",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.5.zip",
-  "sha256": "a77ced209bc946abfc12ec5e72654e5992948bb70555e20c6dd446d6c7294ded",
-  "notes": "1. 单 C 盘电脑（无 D/E 盘）及旧版底座取消底栏红底“C盘”告警与首次迁盘弹窗，改为温和备份提示；2. 「原图核对」新增配图 V3 无损精修（✨ 去毛刺匀线：拓扑护盾保留灰原子球与火焰/木块原色、去除文字红青彩边；🔤 宋体标化学式；⬇️ 导出 WPS ≤6cm 高清 PNG）；3. Word/WPS .docx 导出配图物理高度严格封顶 ≤ 6.0 cm。",
-  "publishedAt": "2026-12-16T07:36:25.421Z",
+  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.6.zip",
+  "sha256": "79e0ed60632cd5415c51143fc584bdc01a3785a91d98581ba6a9b39b45fe2696",
+  "notes": "1. 学生卷与讲评 PPTX 防泄密再加固，修复 PPTX 在 PowerPoint/WPS 的损坏修复提示；2. 化学公式导出修复 Fe³⁺/Cu²⁺/SO₄²⁻ 离子上下标与 \\dfrac/\\tfrac 兼容；3. Word 导出重复图片去重并启用 ZIP 压缩，大卷体积显著缩小；4. 优化批量回填答案与大题库 .zip 备份恢复流畅度。",
+  "publishedAt": "2026-12-19T08:12:10.620Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "XFVJ9jL2yaSMf1VAksCzeDm0Cu+Y1AvzfyA9rJfhbMw00kT/s9SqHsmKWeEv7WMGagPjAqO1LP9R7Y2QT6fFDw=="
+  "signature": "WitC+2+FOaEzmdFmlM3SKVkOm6DSfuLyGrMmHwrgXW+9mE/+2HCHvnJ6QmRHTtA1UkScAFpVcfrE82n1IWCKDQ=="
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.6",
+  "version": "2.1.3-hot.7",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://raw.githubusercontent.com/foxmuldery/gaoren-tiku-releases/main/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.6.zip",
+  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.7.zip",
   "sha256": "79e0ed60632cd5415c51143fc584bdc01a3785a91d98581ba6a9b39b45fe2696",
-  "notes": "1. 学生卷与讲评 PPTX 防泄密再加固，修复 PPTX 在 PowerPoint/WPS 的损坏修复提示；2. 化学公式导出修复 Fe³⁺/Cu²⁺/SO₄²⁻ 离子上下标与 \\dfrac/\\tfrac 兼容；3. Word 导出重复图片去重并启用 ZIP 压缩，大卷体积显著缩小；4. 优化批量回填答案与大题库 .zip 备份恢复流畅度。",
-  "publishedAt": "2026-12-19T08:12:10.620Z",
+  "notes": "1. 修复旧底座（v2.1.0/v2.1.1）国内网络在线热更新下载失败问题，默认切换至 apps.foxlaoy.com 稳定线路；2. 包含学生卷与讲评 PPT 防漏答案加固、修复 PPT 打开修复提示、化学离子与分式 OMML 导出优化、Word 重复图片去重压缩及大题库备份惰性读图。",
+  "publishedAt": "2026-12-21T08:51:05.797Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "WitC+2+FOaEzmdFmlM3SKVkOm6DSfuLyGrMmHwrgXW+9mE/+2HCHvnJ6QmRHTtA1UkScAFpVcfrE82n1IWCKDQ=="
+  "signature": "5iWDJWVZNKUNgCEgi5FylIVQV8dZBBC4ZIhFpUGDVJhbfojOYost2tPwPnOGX7MP14eXLT6rFI/7mfPgVPMYBg=="
 }

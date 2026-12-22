@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.8",
+  "version": "2.1.3-hot.9",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.8.zip",
-  "sha256": "a2508cf214e4abab88b89f694818d75b31b35f3af918a2fc969f3b3fecddb037",
-  "notes": "1. 粘贴切题新增保留「答案」与「解析」区域配图，同时加固粘贴图片链接白名单、SVG 净化与异常 HTML 实体防崩；2. 应用重启后点击「从断点继续扫」自动引导重新确认原 PDF 授权并接着剩余页码续扫，取消选择保留原断点不丢进度。",
-  "publishedAt": "2026-12-22T02:13:09.791Z",
+  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.9.zip",
+  "sha256": "6967d405043508b260f0e4efe2db4420e3fcc9ceade5ad51e77ad8cb7c83d6bd",
+  "notes": "新增目录树一键全部展开/收起开关与首次默认仅展开第1单元（自动记忆折叠状态）；新增左侧目录边栏收起/展开开关；内置人教版（2024）九年级化学上下册完整默认章节模板（12单元62节点，支持一键幂等载入与编辑微调）。",
+  "publishedAt": "2026-12-22T05:08:01.401Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "5tjra42ICWqu7OLtDC8Zubq0YduxV/Smz85z/ikanpTf7F3O82PNLFt+scBfm1pNliopsD2OAVARNUtgEV39Bw=="
+  "signature": "QdjTj4SxO4I+Vans4ZQ4JdtFiG1zET+Jo5q+EvTKrQuVs6e1v3kxd90L1w5g9zm3Q3UhenomAvCRPP5M/jZ5Bg=="
 }

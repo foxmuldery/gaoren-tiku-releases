@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.10",
+  "version": "2.1.3-hot.11",
   "sku": "free",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.3-hot.10.zip",
-  "sha256": "22327340f2fd529ea4a7a568e9fb8f0984a0c9794bc06a4411a8381f43151a3d",
-  "notes": "新增内置初高中全科多版本教材目录模板库（47套 · 9学科 · 16个主流版本，含人教2024/2025新教材、沪教、鲁教、科粤、鲁科、苏教、沪科、北师大、苏科、教科、粤教、华师大、浙教、湘教、人教B及全国统编语史政）；支持按学段/学科/版本/章节搜索，一键幂等载入或载入编辑区微调。",
-  "publishedAt": "2026-12-22T05:42:05.284Z",
+  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.3-hot.11.zip",
+  "sha256": "1ebaaefa7a31ad80068b60b976e1c651b3e458a55fa3ae287057c7409cfe5768",
+  "notes": "精修台选项框支持 Ctrl+V 直接粘贴选项配图，支持按光标行自动定位 A/B/C/D、纯图选项自动补位、选项配图缩略条一键删除，以及将题干配图一键移至指定选项（学生卷/教师卷/PPT 自动嵌入）",
+  "publishedAt": "2026-12-22T08:49:20.222Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "8JR2V6y392UYe7wOwWk9PTjboURb1EaUZjEpr4+GuxbMSNPWmrccnAKXT5KucNe51BAYA7/ZCNS/BRYI8BWyCw=="
+  "signature": "TPU/17+873fI1Srof/XTyqBFmIPXAEla3E6PpnmwVJ8YgCwHBLTvUr+89N3a7owFyOSf8n5AOzlFJsSxYU5bBA=="
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.9",
+  "version": "2.1.3-hot.10",
   "sku": "free",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.3-hot.9.zip",
-  "sha256": "6967d405043508b260f0e4efe2db4420e3fcc9ceade5ad51e77ad8cb7c83d6bd",
-  "notes": "新增目录树一键全部展开/收起开关与首次默认仅展开第1单元（自动记忆折叠状态）；新增左侧目录边栏收起/展开开关；内置人教版（2024）九年级化学上下册完整默认章节模板（12单元62节点，支持一键幂等载入与编辑微调）。",
-  "publishedAt": "2026-12-22T05:09:12.618Z",
+  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.3-hot.10.zip",
+  "sha256": "22327340f2fd529ea4a7a568e9fb8f0984a0c9794bc06a4411a8381f43151a3d",
+  "notes": "新增内置初高中全科多版本教材目录模板库（47套 · 9学科 · 16个主流版本，含人教2024/2025新教材、沪教、鲁教、科粤、鲁科、苏教、沪科、北师大、苏科、教科、粤教、华师大、浙教、湘教、人教B及全国统编语史政）；支持按学段/学科/版本/章节搜索，一键幂等载入或载入编辑区微调。",
+  "publishedAt": "2026-12-22T05:42:05.284Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "Q1wM5t4I5WzEP2rW7lLTweeMzCHhFo432QHFM4kDqnPv/OKAUoIEzi/lTdAqmFdVZ0GJ4Hfh544AMJyS8YiTDg=="
+  "signature": "8JR2V6y392UYe7wOwWk9PTjboURb1EaUZjEpr4+GuxbMSNPWmrccnAKXT5KucNe51BAYA7/ZCNS/BRYI8BWyCw=="
 }

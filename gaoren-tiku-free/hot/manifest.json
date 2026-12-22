@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.11",
+  "version": "2.1.3-hot.12",
   "sku": "free",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.3-hot.11.zip",
-  "sha256": "1ebaaefa7a31ad80068b60b976e1c651b3e458a55fa3ae287057c7409cfe5768",
-  "notes": "精修台选项框支持 Ctrl+V 直接粘贴选项配图，支持按光标行自动定位 A/B/C/D、纯图选项自动补位、选项配图缩略条一键删除，以及将题干配图一键移至指定选项（学生卷/教师卷/PPT 自动嵌入）",
-  "publishedAt": "2026-12-22T08:49:20.222Z",
+  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.3-hot.12.zip",
+  "sha256": "b856196878b528175cf7fe6a68d47e35ab0a6dcc2ca538987d61c0d065f5b0a5",
+  "notes": "全新「选题组卷」左右分栏体验：顶部「组卷出卷」改为带题数角标的开关，打开后在真实题库区右侧直接展开组卷完全体，支持把左侧题卡直接拖入右侧试卷任意位置，并在卷面上下拖拽调序与一键全屏看卷",
+  "publishedAt": "2026-12-22T09:32:19.613Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "TPU/17+873fI1Srof/XTyqBFmIPXAEla3E6PpnmwVJ8YgCwHBLTvUr+89N3a7owFyOSf8n5AOzlFJsSxYU5bBA=="
+  "signature": "sjcos3IVsQwg2bB7POIhC2vbiCV15u5CFy24f+rPRAioUKyvuLfbD/hbW5jGqhHsVvieWgs3Mo0ldZdiFVXkCw=="
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.12",
+  "version": "2.1.3-hot.13",
   "sku": "free",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.3-hot.12.zip",
-  "sha256": "b856196878b528175cf7fe6a68d47e35ab0a6dcc2ca538987d61c0d065f5b0a5",
-  "notes": "全新「选题组卷」左右分栏体验：顶部「组卷出卷」改为带题数角标的开关，打开后在真实题库区右侧直接展开组卷完全体，支持把左侧题卡直接拖入右侧试卷任意位置，并在卷面上下拖拽调序与一键全屏看卷",
-  "publishedAt": "2026-12-22T09:32:19.613Z",
+  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku-free/hot/bundles/gaoren-hot-bundle-2.1.3-hot.13.zip",
+  "sha256": "647549596100ff84e2239be9b7c8a1bf7abcfd4d60cca2c7550973517058a770",
+  "notes": "1. 配图默认调大并新增顶栏「图幅」档位切换与点击高清大图灯箱；2. 新入库题目默认不再自动加入组卷；3. 一键清洗支持接排小问（1）（2）自动换行；4. 全链路支持豆包/DeepSeek复制的 \\(...\\) / \\boldsymbol / \\xlongequal 公式渲染与 Word 可编辑导出；5. 修复拖拽组卷持久化、选项贴图草稿一致性，目录模板按需分包瘦身 75kB",
+  "publishedAt": "2026-12-23T06:11:04.701Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "sjcos3IVsQwg2bB7POIhC2vbiCV15u5CFy24f+rPRAioUKyvuLfbD/hbW5jGqhHsVvieWgs3Mo0ldZdiFVXkCw=="
+  "signature": "pGdR6/3PF/AeOlXPJnmgbjS7BCwIML6dXIzdOitqUSLbQdZoPGciUJlUj5G3fLkTgv9G/zNvY5Dz86q1LkV5AQ=="
 }

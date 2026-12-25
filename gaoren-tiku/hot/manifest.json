@@ -1,11 +1,11 @@
 {
-  "version": "2.1.3-hot.14",
+  "version": "2.1.3-hot.15",
   "sku": "commercial",
   "minNativeVersion": "2.1.0",
-  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.14.zip",
-  "sha256": "e9c45107b0f24d491c7f386662c255b056e12612de2aa1e54a0919c5613e2469",
-  "notes": "扫描 PDF 改为逐页独立识别彻底解决 8 面 A4 等多公式卷 180 秒超时失败问题，支持实时逐页进度、跨页长题缝合、首页自动停在末页与断点防丢；同步合入配图防跨页串图、按库/按文件断点隔离、PPTX 双条件/跨行箭头、LaTeX 行距兼容与高清灯箱缩放修复",
-  "publishedAt": "2026-12-25T08:22:26.922Z",
+  "bundleUrl": "https://apps.foxlaoy.com/gaoren-tiku/hot/bundles/gaoren-hot-bundle-2.1.3-hot.15.zip",
+  "sha256": "bdb811f40ad7b7fe430a06162c2835cf4697f29256e47c0ec4234d16db230d6f",
+  "notes": "修复大题库下点击「反馈/在线更新」触发整页重绘导致假死（改为独立弹窗局部刷新）；新增免费版合并统一正式版与 v2.1.0 老底座升级弹窗引导（内置一键备份带走防丢题教程、最新正式版直链下载与 VIP 激活码指引）；延续逐页防超时 PDF 扫描识题",
+  "publishedAt": "2026-12-25T09:05:34.683Z",
   "keyId": "hot-ed25519-v1",
-  "signature": "e2EhWtnpGgWo3kh5uR7mYpNNO5+3PENkVtIR8y2feJwwMjKjkPRvDDpt5rzPdDeN3/9FajYs6UqXtQzTkiU6BQ=="
+  "signature": "o7hBVesuUzDYgJ9h5k1odhnOd5O3FdWUbxxZ6xrwdCvgoF8ivP4pcSOB67eaLRHEfQL8ynpLWKsBtswBlqtbCA=="
 }
